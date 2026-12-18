@@ -36,6 +36,8 @@
 # https://bsky.app/profile/example.bsky.social/post/3lxxxxxxxxxxx
 # ===========================
 ---
+https://x.com/naruruel/status/2133849262958027231
+---
 https://x.com/naruruel/status/2133848565646848058
 ---
 https://x.com/naruruel/status/2133124512954605974
@@ -53,5 +55,3 @@ https://x.com/naruruel/status/2129871755259109755
 https://x.com/naruruel/status/2128777913294278925
 ---
 https://x.com/naruruel/status/2128777661048926456
----
-https://x.com/naruruel/status/2128050060281962861
